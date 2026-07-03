@@ -1,0 +1,19 @@
+enabled: true
+
+fallback:
+  tab-prefix: "<#33BBFF>"
+  tab-suffix: ""
+  abovename:
+    - "<#33BBFF>%player_name%"
+  belowname: []
+
+groups:
+  default:
+    tab-prefix: "%luckperms_prefix%"
+    tab-suffix: "     "
+    abovename:
+      - "{animation}"
+      - ""
+      - "%luckperms_prefix%%player_name%"
+    belowname:
+      - "&c%player_health% máu"

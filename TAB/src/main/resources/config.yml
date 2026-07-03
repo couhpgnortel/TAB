@@ -1,0 +1,42 @@
+tablist:
+  enabled: true
+  abovename:
+    enabled: true
+    hide-default-nametag: true
+    height: 0.25
+    line-spacing: 0.28
+    # Legacy alias for height. Keep this if your old config already uses it.
+    y-offset: 0.25
+    background-enabled: false
+    # Use #RRGGBB with background-alpha, or #AARRGGBB directly.
+    background-color: "#555555"
+    background-alpha: 110
+  update-interval: 20
+  header:
+    - ""
+    - "#99FFFF&lMEGAMC"
+    - "&f&lNETWORK"
+    - ""
+  footer:
+    - ""
+    - "   &fping: #FDDAAA%ping% &8/ &fonline: &b%online% &8/ &ftps: &a%tps%   "
+    - ""
+
+scoreboard:
+  enabled: true
+  update-interval: 20
+  hide-numbers: true
+  title: "     &8[&f&lSKY#33BBFF&lFREE&8]     "
+  lines:
+    - ""
+    - "&f&lIG &8/ #99FFFF%player%"
+    - ""
+    - "  &8○ &fBạc: &7%vault_eco_balance_formatted% &a$"
+    - "  &8○ &fXu: &e%playerpoints_points% ₩"
+    - "  &8○ &fExp: &7%player_total_exp% #88AAFF〄"
+    - ""
+    - "  &8○ &fCấp độ: &7%superior_island_level_format% &e🏅" # ★
+    - "  &8○ &fHạng: &7%superior_island_top_level_position%"
+    - ""
+    - "&f&lIP &8/ #FDDAAAmegamc.vn"
+    - ""

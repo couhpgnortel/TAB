@@ -1,0 +1,55 @@
+enabled: true
+
+# Use {animation:name} in groups.yml abovename/belowname lines.
+# /tab animation set <animation> <player/*> overrides animation tokens for targeted online players.
+# /tab animation unset <animation> <player/*> hides that animation for targeted online players.
+# {animation} shows only the command-assigned animation.
+# %animation:name% and %animation% are also supported, but braces avoid PlaceholderAPI conflicts.
+#
+# Compact styles:
+# style: shimmer/shine/sweep -> colors move across every character.
+# style: pulse/blink -> the whole text changes color by frame.
+# interval: 1 is the smoothest possible server-side animation at 20 TPS.
+# steps controls generated frame count; larger steps make gradients smoother.
+# format is optional, for example "&l" for bold.
+# prefix/suffix are optional static wrappers, for example prefix: "&8[ " and suffix: " &8]".
+# You can still use frames: [...] for fully manual animations.
+animations:
+  moderator:
+    interval: 1
+    style: shimmer
+    prefix: "&8["
+    text: "MODERATOR"
+    suffix: "&8]"
+    format: "&l"
+    steps: 50
+    colors:
+      - "#F2A0A8"
+      - "#EB9DB3"
+      - "#E49ABD"
+      - "#DE96C8"
+      - "#D793D3"
+      - "#D090DD"
+      - "#C98DE8"
+      - "#D29EE7"
+      - "#DBAFE5"
+      - "#E4C0E4"
+      - "#EDD0E3"
+      - "#F6E1E1"
+      - "#FFF2E0"
+      - "#FDE4D7"
+      - "#FBD7CD"
+      - "#F8C9C4"
+      - "#F6BBBB"
+
+  server:
+    interval: 1
+    style: pulse
+    text: "MEGAMC"
+    steps: 12
+    format: "&l"
+    colors:
+      - "#99FFFF"
+      - "#FFFFFF"
+      - "#33BBFF"
+      - "#FFFFFF"

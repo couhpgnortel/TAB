@@ -1,0 +1,23 @@
+enabled: true
+message-colors: false
+capitalize-first-letter: true
+
+groups:
+  default:
+    format: "%luckperms_prefix%%player%: &7{message}" # Xài {name} nếu dùng ở dưới.
+#    name: "%luckperms_prefix%%player_name%"
+    hover:
+      - "#33BBFF%player_name% &8| &a%ping%ms "
+      - ""
+      - "  &8○ &fMáu: &c%health%/%maxhealth%"
+      - ""
+      - "  &8○ &fBạc: &7%vault_eco_balance_formatted% &a$"
+      - "  &8○ &fXu: &e%playerpoints_points% ₩"
+      - ""
+      - "  &8○ &e★ &7%superior_island_level_format%"
+      - "  &8○ &a🏅 &7%superior_island_top_level_position%"
+      - ""
+  admin:
+    format: "\n\n&8[#FF7788&lTHÔNG BÁO&8] &f➜ {name}\n \n  &7: &b&l{message}\n\n"
+    name: "%luckperms_prefix%%player_name%"
+    hover: []
